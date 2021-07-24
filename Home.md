@@ -20,3 +20,6 @@ To train our model, we used Huggingface's [Transformers](https://github.com/hugg
 Our training scripts are based on the Flax Causal Language Modelling script from [here](https://github.com/huggingface/transformers/blob/master/examples/flax/language-modeling/run_clm_flax.py). However, we heavily modified this script to support the GPT3 learning rate scheduler, weights and biases report monitoring, and gradient accumulation since we only had access to TPUv3-8s for training and so large batch sizes (1024-2048) would not fit in memory.
 
 Please visit our [models page](https://github.com/ncoop57/gpt-code-clippy/wiki/Models) to see the models we trained and the results of our fine-tuning.
+
+## Future
+[Eleuther AI] has kindly agreed to provide us with the necessary computing resources to continue developing our project. Our ultimate aim is to not only develop an open source version of Github's Code Copilot but one which is of comparable performance and ease of use. To that end, we are continually expanding our dataset and developing better models. 
