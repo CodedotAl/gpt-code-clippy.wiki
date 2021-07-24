@@ -1,9 +1,17 @@
-# GPT-Code-Clippy
-GPT-Code-Clippy (GPT-CC) is an open source version of [GitHub Copilot](https://copilot.github.com/), a language model -- based on [GPT-3](https://arxiv.org/abs/2005.14165), called [GPT-Codex](https://arxiv.org/abs/2107.03374) -- that is fine-tuned on publicly available code from GitHub.
-Like GPT-3 it is trained with Causal Language Modelling Objective over Pre-Trained [GPT-Neo](https://github.com/EleutherAI/gpt-neo).
 <p align="center">
     <br>
     <img src="https://raw.githubusercontent.com/ncoop57/gpt-code-clippy/camera-ready/code_clippy_logo.jpg" width="256"/>
     <br>
     Courtesy of the awesome Aimee Trevett!
 <p>
+
+# What is GPT-Code-Clippy?
+GPT-Code-Clippy (GPT-CC) is a community effort to create an open source version of [GitHub Copilot](https://copilot.github.com/), a language model -- based on [GPT-3](https://arxiv.org/abs/2005.14165), called [GPT-Codex](https://arxiv.org/abs/2107.03374). GPT-CC is fine-tuned on publicly available code from GitHub. It was created to allow researchers to easily study large deep learning models that are trained on code to better understand their abilities and limitations. It uses the [GPT-Neo](https://github.com/EleutherAI/gpt-neo) model as the base language model, which been trained on [the Pile]() dataset, and uses the Causal Language Modelling Objective to train the model.
+
+
+## How did we do it?
+To train our model, we used Huggingface's [Transformers](https://github.com/huggingface/transformers) library and specifically their [Flax](https://github.com/google/flax) API to fine-tune our model on various code datasets including one of our own, which we scraped from GitHub. Please visit our [datasets page](https://github.com/ncoop57/gpt-code-clippy/wiki/Datasets) for more information regarding them. We used the hyperparameters discussed in the [GPT-3 small](https://github.com/EleutherAI/gpt-neo/blob/master/configs/gpt3_small_256.json) configuration from EleutherAI's [GPT-Neo](https://github.com/EleutherAI/gpt-neo) model. Modifying the batch size and learning rate as suggested by people in EleutherAI's discord server when fine-tuning the model. We decided to fine-tune rather than train from scratch since in OpenAI's [GPT-Codex](https://arxiv.org/abs/2107.03374) paper, they report that training from scratch and fine-tuning the model are both equally in performance. However, fine-tuning allowed the model to converge faster than training from scratch. Therefore, we all of the versions of our models are fine-tuned.
+
+Our training scripts are based on the Flax Causal Language Modelling script from [here](https://github.com/huggingface/transformers/blob/master/examples/flax/language-modeling/run_clm_flax.py). However, we heavily modified this script to support the GPT3 learning rate scheduler, weights and biases report monitoring, and gradient accumulation since we only had access to TPUv3-8s for training and so large batch sizes (1024-2048) would not fit in memory.
+
+Please visit our [models page](https://github.com/ncoop57/gpt-code-clippy/wiki/Models) to see the models we trained and the results of our fine-tuning.
