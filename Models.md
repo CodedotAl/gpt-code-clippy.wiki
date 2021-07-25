@@ -1,4 +1,3 @@
-# Models
 * To view the model cards please click the links provided in the `Model`column below
 * 
 
