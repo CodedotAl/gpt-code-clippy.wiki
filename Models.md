@@ -1,4 +1,5 @@
 ## GPT-Neo
+GPT-Neo is an implementation of model & data-parallel GPT-2 and GPT-3-like models by Eleuther Ai, utilizing Mesh Tensorflow for distributed support and specially designed for TPUs.
 ![GPT-Neo architecture](https://miro.medium.com/max/6000/0*NWhpHJn3f17fH6ih.png)
 
 ## Model base
