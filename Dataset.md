@@ -4,7 +4,7 @@ We used a number of datasets to train different versions of our model, all of th
 - [`APPS`](https://github.com/hendrycks/apps): A dataset of various programming competition problems.
 - [`CodeSearchNet Challenge Data`](https://huggingface.co/datasets/code_search_net): A dataset of methods from six different programming languages.
 
-## Out Code Clippy Dataset:
+## Our Code Clippy Dataset:
 To create this dataset, we used https://seart-ghs.si.usi.ch/ to filter and collect GitHub repositories to scrape text data. We used the following filters:
 
 - `star_count > 10`
@@ -23,7 +23,7 @@ We are currently working on getting these datasets (duplicate and non-duplicate 
 The Pre-Trained Model is fine-tuned with [APPS Dataset](https://arxiv.org/abs/2105.09938). APPS Benchmark includes 10,000 problems, which range from having simple one-line solutions to being substantial algorithmic challenges. The Fine-Tuning is done by giving initial context by giving the _Natural Language Prompt alongside the Starter Code, Sample Input/Output_.
 
 ## Supported Tasks and Leaderboards
-`language-modelling`: The dataset can be used to train a model for language modelling for modelling programming languages, which consists of pretraining/finetuning a model to predict missing tokens, either causally or masked, given some context. Success on this task is typically measured by achieving a low perplexity score.
+`language-modelling`: The dataset can be used to train a model for language modeling for modeling programming languages, which consists of pretraining/finetuning a model to predict missing tokens, either causally or masked, given some context. Success on this task is typically measured by achieving a low perplexity score.
 
 ## Dataset Structure
 
