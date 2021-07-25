@@ -13,7 +13,7 @@ GPT-Code-Clippy (GPT-CC) is a community effort to create an open source version 
     <br>
     <img src="https://raw.githubusercontent.com/ncoop57/gpt-code-clippy/camera-ready/code-clippy-demo.gif" width="1024"/>
     <br>
-    Demo of our [VSCode extension](https://github.com/ncoop57/code-clippy-vscode) in action using one of our GPT-Code Clippy models
+    Demo of our VSCode extension in action using one of our GPT-Code Clippy models
 
 <p>
 
@@ -21,7 +21,7 @@ GPT-Code-Clippy (GPT-CC) is a community effort to create an open source version 
 ## Our key contributions
 * Dataset
 * Open sourced codebase
-* VSCode extension and HuggingFace Space demo for immediate use
+* [VSCode extension](https://github.com/ncoop57/code-clippy-vscode) and [HuggingFace Space demo](https://huggingface.co/spaces/flax-community/code-clippy-problem-solver) for immediate use
 
 
 ## How did we do it?
