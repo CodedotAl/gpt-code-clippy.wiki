@@ -7,7 +7,7 @@
     Courtesy of the awesome Aimee Trevett!
 <p>
 
-GPT-Code-Clippy (GPT-CC) is a community effort to create an open-source version of [GitHub Copilot](https://copilot.github.com/), an AI pair programmer based on [GPT-3](https://arxiv.org/abs/2005.14165), called [GPT-Codex](https://arxiv.org/abs/2107.03374). GPT-CC is fine-tuned on publicly available code from GitHub. It was created to allow researchers to easily study large deep learning models that are trained on code to better understand their abilities and limitations. It uses the [GPT-Neo](https://github.com/EleutherAI/gpt-neo) model as the base language model, which has been trained on [the Pile]() dataset, and uses the Causal Language Modelling Objective to train the model.
+GPT-Code-Clippy (GPT-CC) is a community effort to create an open-source version of [GitHub Copilot](https://copilot.github.com/), an AI pair programmer based on [GPT-3](https://arxiv.org/abs/2005.14165), called [GPT-Codex](https://arxiv.org/abs/2107.03374). GPT-CC is fine-tuned on our [GPT Code Clippy](https://github.com/ncoop57/gpt-code-clippy) sourced from publicly available code from GitHub. It was created to allow researchers to easily study large deep learning models that are trained on code to better understand their abilities and limitations. It uses the [GPT-Neo](https://github.com/EleutherAI/gpt-neo) model as the base language model, which has been trained on the [Pile](https://pile.eleuther.ai/) dataset and uses the [Causal Language Modelling](https://arxiv.org/pdf/1901.07291v1.pdf) objective to train the model.
 
 
 <p align="center">
