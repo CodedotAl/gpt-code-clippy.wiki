@@ -39,6 +39,8 @@ Please visit our [models page](https://github.com/ncoop57/gpt-code-clippy/wiki/M
 * Experiment with the use of GPT-J in code generation as recommended by [Evaluating Large Language Models Trained on Code
 ](https://arxiv.org/pdf/2107.03374.pdf)
 * Expand the capabilities of GPT Code Clippy to other languages especially underrepresented ones
+* Devising a custom loss function that penalises uncompilable code
+* Devise ways to update version and updates to programming languages
 
 
 ## Acknowledgements
