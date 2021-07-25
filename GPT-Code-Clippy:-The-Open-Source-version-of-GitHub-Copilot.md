@@ -13,7 +13,7 @@ GPT-Code-Clippy (GPT-CC) is a community effort to create an open source version 
     <br>
     <img src="https://raw.githubusercontent.com/ncoop57/gpt-code-clippy/camera-ready/code-clippy-demo.gif" width="1024"/>
     <br>
-    Demo of one of our GPT-CC models being used in [our clone](https://github.com/ncoop57/code-clippy-vscode) of GitHub Copilot's vscode extension to autogenerate code.
+    Demo of our [VSCode extension](https://github.com/ncoop57/code-clippy-vscode) in action using one of our GPT-Code Clippy models
 
 <p>
 
