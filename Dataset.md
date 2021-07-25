@@ -1,4 +1,3 @@
-# Datasets
 We used a number of datasets to train different versions of our model, all of them code related:
 
 - Our [`Code Clippy Data`](https://the-eye.eu/public/AI/training_data/code_clippy_data/): A dataset scraped of text data (mostly programming languages) scraped from GitHub.
