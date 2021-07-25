@@ -40,15 +40,5 @@ Please visit our [models page](https://github.com/ncoop57/gpt-code-clippy/wiki/M
 ](https://arxiv.org/pdf/2107.03374.pdf)
 * Expand the capabilities of GPT Code Clippy to other languages especially underrepresented ones
 
-## Citation
-If you use our code, models and/or our dataset, please consider citing our wiki:
-```
-@software{gptcc,
-  author       = {Arto, Nathan Cooper, Ben Trevett, Arun Raja, Reshinth Adityan, Santiago Hincapie, Graham Neubig, Mrinal Mathur},
-  title        = {GPT Code Clippy: The Open Source version of GitHub Copilot},
-  month        = July,
-  year         = 2021,
-  url          = {https://github.com/ncoop57/gpt-code-clippy/wiki}
-}
-```
+
 
