@@ -50,4 +50,11 @@ Please visit our [models page](https://github.com/ncoop57/gpt-code-clippy/wiki/M
 
 
 ## Acknowledgements
+* Thomas Wolf, et al. "Transformers: State-of-the-Art Natural Language Processing." Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations. Association for Computational Linguistics.
+* Mark Chen, et al. "Evaluating Large Language Models Trained on Code." (2021).
+* Gao, Leo et al. "The Pile: An 800GB Dataset of Diverse Text for Language Modeling". arXiv preprint arXiv:2101.00027. (2020).
+* Black, Sid et al. "GPT-Neo: Large Scale Autoregressive Language Modeling with Mesh-Tensorflow" (2021).
+
+## Thank you!
+Last but not least, we would like to thank 🤗 Hugging Face for organizing the Flax-Jax Community Week, especially Patrick and Suraj for their fantastic support and ☁️ Google Cloud for providing access to TPUs
 
