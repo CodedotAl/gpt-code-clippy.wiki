@@ -40,7 +40,7 @@ Please visit our [models page](https://github.com/ncoop57/gpt-code-clippy/wiki/M
     <br>
 <p>
 
-[Eleuther AI](https://www.eleuther.ai/) has kindly agreed to provide us with the necessary computing resources to continue developing our project. Our ultimate aim is to not only develop an open-source version of Github's Code Copilot but one which is of comparable performance and ease of use. To that end, we are continually expanding our dataset and developing better models. The following are few action items we aim to tick off in the near future:
+We are excited to share that we will be joining hands with [Eleuther AI](https://www.eleuther.ai/) to bring this project to the next level! EleutherAI has kindly agreed to provide us with the necessary computing resources to continue developing our project. Our ultimate aim is to not only develop an open-source version of Github's Code Copilot but one which is of comparable performance and ease of use. To that end, we are continually expanding our dataset and developing better models. The following are few action items we aim to tick off in the near future:
 * Pretrain the model from scratch with the dataset we have curated from GitHub: This would be quite a straightforward process with the computing resources from Eleuther AI
 * Experiment with the use of GPT-J in code generation as recommended by [Evaluating Large Language Models Trained on Code
 ](https://arxiv.org/pdf/2107.03374.pdf)
@@ -49,7 +49,7 @@ Please visit our [models page](https://github.com/ncoop57/gpt-code-clippy/wiki/M
 * Devise ways to update version and updates to programming languages
 
 
-## Acknowledgements
+## Citations
 * Thomas Wolf, et al. "Transformers: State-of-the-Art Natural Language Processing." Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations. Association for Computational Linguistics.
 * Mark Chen, et al. "Evaluating Large Language Models Trained on Code." (2021).
 * Gao, Leo et al. "The Pile: An 800GB Dataset of Diverse Text for Language Modeling". arXiv preprint arXiv:2101.00027. (2020).
