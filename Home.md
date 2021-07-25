@@ -22,7 +22,7 @@ GPT-Code-Clippy (GPT-CC) is a community effort to create an open-source version 
 ## Our key contributions
 * Our self-curated open-source(d) dataset: [`Code Clippy Data`](https://the-eye.eu/public/AI/training_data/code_clippy_data/)
 * Open sourced codebase: [`GPT Code Clippy`](https://github.com/ncoop57/gpt-code-clippy)
-* Our code-generation model base on HuggingFace: 
+* Our code-generation [model base](https://github.com/ncoop57/gpt-code-clippy/wiki/Models) with supporting model cards 
 * [`VSCode extension`](https://github.com/ncoop57/code-clippy-vscode) and [HuggingFace Space app](https://huggingface.co/spaces/flax-community/code-clippy-problem-solver) for immediate use
 
 
