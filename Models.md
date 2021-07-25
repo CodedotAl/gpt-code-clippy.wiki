@@ -1,5 +1,6 @@
-# Models :
-
+# Models
+* To view the model cards please click the links provided in the `Model`column below
+* 
 
 |    Model     |    Dataset Used     |   pass@1    |   pass@2    |   pass@5    |   pass@10   |
 |     ---      |          ---        | :---------: | :---------: | :---------: | :---------: |
