@@ -8,7 +8,7 @@ HumanEval dataset is used as the evaluation set in the work [Evaluating Large La
 | gpt-neo-125M-apps                 |    0.06%    |    0.12%    |    0.30%    |    0.61%    |
 | dedup-filtered-no-resize-2048bs   |    0.00%    |    0.00%    |    0.00%    |    0.00%    |
 | 1024-filtered                     |    0.00%    |    0.00%    |    0.00%    |    0.00%    |
-| dedup-2048                        |    0.00%    |    0.00%    |    0.00%    |    0.00%    |   
+| dedup-2048                        |    0.00%    |    0.00%    |    0.00%    |    0.00%    |     
 - Apps Eval description
 - Our evaluation script and how to run it
 - Issues we had with getting APPs eval to work
