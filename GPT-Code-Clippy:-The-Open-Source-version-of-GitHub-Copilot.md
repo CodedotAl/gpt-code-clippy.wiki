@@ -8,11 +8,13 @@
 # What is GPT-Code-Clippy?
 GPT-Code-Clippy (GPT-CC) is a community effort to create an open source version of [GitHub Copilot](https://copilot.github.com/), a language model -- based on [GPT-3](https://arxiv.org/abs/2005.14165), called [GPT-Codex](https://arxiv.org/abs/2107.03374). GPT-CC is fine-tuned on publicly available code from GitHub. It was created to allow researchers to easily study large deep learning models that are trained on code to better understand their abilities and limitations. It uses the [GPT-Neo](https://github.com/EleutherAI/gpt-neo) model as the base language model, which been trained on [the Pile]() dataset, and uses the Causal Language Modelling Objective to train the model.
 
-Demo of one of our GPT-CC models being used in [our clone](https://github.com/ncoop57/code-clippy-vscode) of GitHub Copilot's vscode extension to autogenerate code.
+
 <p align="center">
     <br>
     <img src="https://raw.githubusercontent.com/ncoop57/gpt-code-clippy/camera-ready/code-clippy-demo.gif" width="1024"/>
     <br>
+    Demo of one of our GPT-CC models being used in [our clone](https://github.com/ncoop57/code-clippy-vscode) of GitHub Copilot's vscode extension to autogenerate code.
+
 <p>
 
 
