@@ -7,7 +7,7 @@ GPT-Neo is an implementation of model & data-parallel GPT-3-like models by Eleut
     <br>
 <p>
 
-In our case of code generation, we feed in a `problem statement` and some `starter code` as the input and the output the code generated in addition to the starter code:
+In our case of code generation, we feed in a `problem statement` and some `starter code` as the input and the output is the `solution` or the code generated in addition to the starter code:
 
 <p align="center">
     <br>
