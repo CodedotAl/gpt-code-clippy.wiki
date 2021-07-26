@@ -1,6 +1,6 @@
 We used a number of datasets to train different versions of our model, all of them code related:
 
-- Our [`Code Clippy Data`](https://the-eye.eu/public/AI/training_data/code_clippy_data/): A dataset scraped of text data (mostly programming languages) scraped from GitHub.
+- Our [`Code Clippy Data`](https://the-eye.eu/public/AI/training_data/code_clippy_data/): A dataset scraped of text data (mostly programming languages) scraped from GitHub. It is currently hosted on [The Eye](https://the-eye.eu/) which is a non-profit, community-driven open directory data archive
 - [`APPS`](https://github.com/hendrycks/apps): A dataset of various programming competition problems.
 - [`CodeSearchNet Challenge Data`](https://huggingface.co/datasets/code_search_net): A dataset of methods from six different programming languages.
 
