@@ -25,6 +25,7 @@ GPT-Code-Clippy (GPT-CC) is a community effort to create an open-source version 
 * Our code-generation [model base](https://github.com/ncoop57/gpt-code-clippy/wiki/Models) with supporting model cards 
 * [`VSCode extension`](https://github.com/ncoop57/code-clippy-vscode) and [HuggingFace Space app](https://huggingface.co/spaces/flax-community/code-clippy-problem-solver) for immediate use
 > We just added a feature to our demo which takes a screenshot of the code generated via [Carbon](https://carbon.now.sh/) which can be easily shared on social media!
+> ![](https://i.imgur.com/r3J92W3_d.webp?maxwidth=760&fidelity=grand)
 
 
 ## How did we do it?
