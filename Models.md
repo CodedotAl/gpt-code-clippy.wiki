@@ -1,10 +1,24 @@
 ## GPT-Neo
-GPT-Neo is an implementation of model & data-parallel GPT-2 and GPT-3-like models by Eleuther Ai, utilizing Mesh Tensorflow for distributed support and specially designed for TPUs.
+GPT-Neo is an implementation of model & data-parallel GPT-3-like models by Eleuther AI and specially designed for TPUs. A sample input-output of the model is shown below:
 
-![GPT-Neo architecture](https://miro.medium.com/max/6000/0*NWhpHJn3f17fH6ih.png)
+<p align="center">
+    <br>
+    <img src="https://jalammar.github.io/images/gpt3/01-gpt3-language-model-overview.gif" width="500"/>
+    <br>
+<p>
+
+In our case of code generation, we feed in a `problem statement` and some `starter code` as the input and the output the code generated in addition to the starter code:
+
+<p align="center">
+    <br>
+    <img src="https://i.ibb.co/cg7fZvG/demo-cap.jpg" width="500"/>
+    <br>
+<p>
+
+
 
 ## Causal Language Modelling
-Causal language modelling is the task of predicting the token following a sequence of tokens. In this situation, the model only attends to the left context (tokens on the left of the mask) (HuggingFace (n.d.)) and thus is useful for generation tasks.
+Causal language modelling (CLM) is the task of predicting the token following a sequence of tokens. In this situation, the model only attends to the left context (tokens on the left of the mask) (HuggingFace (n.d.)) and thus is useful for generation tasks. Since we have framed our code generation task such that problem statement and starter code is provided and the code following that is being predicted (left context) CLM was appropriate for us 
 
 ## Training
 
