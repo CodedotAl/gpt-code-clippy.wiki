@@ -36,14 +36,8 @@ Our training scripts are based on the Flax Causal Language Modelling script from
 Please visit our [models page](https://github.com/ncoop57/gpt-code-clippy/wiki/Models) to see the models we trained and the results of our fine-tuning.
 
 ## Future
-<p align="center">
-    <br>
-    <img src="https://avatars.githubusercontent.com/u/68924597?s=200&v=4" width="128"/>
-    <br>
-<p>
-
-We are excited to share that we will be joining hands with [Eleuther AI](https://www.eleuther.ai/) to bring this project to the next level! EleutherAI has kindly agreed to provide us with the necessary computing resources to continue developing our project. Our ultimate aim is to not only develop an open-source version of Github's Code Copilot but one which is of comparable performance and ease of use. To that end, we are continually expanding our dataset and developing better models. The following are few action items we aim to tick off in the near future:
-* Pretrain the model from scratch with the dataset we have curated from GitHub: This would be quite a straightforward process with the computing resources from Eleuther AI
+Our ultimate aim is to not only develop an open-source version of Github's Code Copilot, but one which is of comparable performance and ease of use. To that end, we are continually expanding our dataset and developing better models. The following are few action items we aim to tick off in the near future:
+* Pretrain the model from scratch with the dataset we have curated from GitHub: We believe this would be quite a straightforward process if we have the computing resources.
 * Experiment with the use of GPT-J in code generation as recommended by [Evaluating Large Language Models Trained on Code
 ](https://arxiv.org/pdf/2107.03374.pdf)
 * Expand the capabilities of GPT Code Clippy to other languages especially underrepresented ones
